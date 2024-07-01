@@ -37,6 +37,15 @@ In rare cases, the lowest vertebrae aren't visible in the imagery. Predictions a
 
 For this competition, the any_severe_scalar is set to 1.0.
 
+#### Deadlines
+- **May 16, 2024:** Start Date
+- **October 1, 2024:** Entry Deadline
+- **October 1, 2024:** Team Merger Deadline
+- **October 8, 2024:** Final Submission Deadline
+- **October 28, 2024:** Winners’ Requirements Deadline
+
+All deadlines are at 11:59 PM UTC unless otherwise noted.
+
 #### Team
 - **Ed Izaguirre** - [Role]
 - **Joel Wigton** - [Role]
