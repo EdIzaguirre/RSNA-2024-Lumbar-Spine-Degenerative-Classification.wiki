@@ -47,5 +47,5 @@ For this competition, the any_severe_scalar is set to 1.0.
 All deadlines are at 11:59 PM UTC unless otherwise noted.
 
 #### Team
-- **Ed Izaguirre** - [Role]
-- **Joel Wigton** - [Role]
+- **Ed Izaguirre** - Either **Data Specialist and Preprocessing Lead** or **Model Specialist and Evaluation Lead**
+- **Joel Wigton** - Either **Data Specialist and Preprocessing Lead** or **Model Specialist and Evaluation Lead**
