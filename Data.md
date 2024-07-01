@@ -1,6 +1,6 @@
-#### Description
 **Link to Data:** https://www.kaggle.com/competitions/rsna-2024-lumbar-spine-degenerative-classification/data
 
+#### Description
 The goal is to identify medical conditions affecting the lumbar spine in MRI scans. This competition uses a hidden test set. The dataset includes several key files:
 
 #### Files
