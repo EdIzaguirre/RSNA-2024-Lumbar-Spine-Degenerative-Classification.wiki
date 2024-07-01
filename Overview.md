@@ -1,12 +1,12 @@
 Competition
 
-Title: [Kaggle Competition Title]
+**Title**: [Kaggle Competition Title]
 
-Link: [Kaggle Competition URL]
+**Link**: [Kaggle Competition URL]
 
-Deadline: [Competition Deadline]
+**Deadline**: [Competition Deadline]
 
-Team
-[Name 1] - [Role]
+**Team**
+Ed Izaguirre
 
-[Name 2] - [Role]
+Joel Wigton
