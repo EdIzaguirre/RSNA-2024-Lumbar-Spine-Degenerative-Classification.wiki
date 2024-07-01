@@ -1,5 +1,5 @@
 Home
-Welcome to the [Your Team Name] Kaggle Competition Wiki! Here you will find all the key information for our project.
+Welcome to the Neural Net Ninjas Kaggle Competition Wiki! Here you will find all the key information for our project.
 
 Pages:
 
