@@ -4,7 +4,7 @@ Welcome to the Neural Net Ninjas Kaggle Competition Wiki! Here you will find all
 
 #### Competition
 - **Title:** RSNA 2024 Lumbar Spine Degenerative Classification
-- **Link:** [Kaggle Competition URL]
+- **Link:** https://www.kaggle.com/competitions/rsna-2024-lumbar-spine-degenerative-classification/overview
 - **Deadline:** October 8, 2024
 
 #### Goal
