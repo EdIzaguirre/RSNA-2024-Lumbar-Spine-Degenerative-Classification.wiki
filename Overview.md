@@ -25,7 +25,7 @@ Sample weights:
 
 Prediction format:
 ```
-row_id,normal_mild,moderate,severe`
+row_id,normal_mild,moderate,severe
 123456_left_neural_foraminal_narrowing_l1_l2,0.333,0.333,0.333
 123456_left_neural_foraminal_narrowing_l2_l3,0.333,0.333,0.333
 123456_left_neural_foraminal_narrowing_l3_l4,0.333,0.333,0.333
